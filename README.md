@@ -23,7 +23,7 @@ Actualmente trabajando en **ITECAM** y desarrollando soluciones de observabilida
 
 - **[TraceAgent](https://github.com/LixusSoftware/TraceAgent)** — Plataforma de observabilidad y trazabilidad en tiempo real para agentes de IA: registra llamadas a herramientas, rutas de decisión, eventos e inspección de grafos. Desarrollado con Python (FastAPI), React, streaming SSE y soporte nativo para LangChain.
 - **[neokimi](https://github.com/enrik-0/neokimi)** — Integración de Kimi Code en NeoVim.
-- **[decimetro](https://github.com/enrik-0/decimetro)** — App móvil de medición acústica con VU meter y pitido reactivo según umbrales de decibelios (React Native / Expo + TypeScript).
+- **[decimetro](https://github.com/enrik-0/decimetro)** — App móvil de medición acústica con VU meter y pitido reactivo según umbrales de decibelios
 - **[Vortex](https://github.com/enrik-0/vortex)** — Framework modular y ligero de backend en Java con enrutamiento dinámico, middleware configurable y bajo nivel de fricción.
 
 ---
@@ -32,8 +32,8 @@ Actualmente trabajando en **ITECAM** y desarrollando soluciones de observabilida
 
 Herramientas de escritorio y mods orientados a la optimización, telemetría y calidad de vida en **Factorio**:
 
-- **[Factorio Discord Rich Presence](https://github.com/enrik-0/factorio-discord-rich-presence)** — Aplicación de escritorio escrita en **Rust** con integración en **Lua** para mostrar estado de la partida, planeta, investigación activa, tiempo jugado y ciencia por minuto (SPM) en Discord. Incluye instalador para Windows (Inno Setup) con detección automática de Steam y publicación en el Factorio Mod Portal.
-- **[PowerOverload](https://github.com/tburrows13/PowerOverload)** — Contribuciones activas en **Lua** al mod de reestructuración de la red eléctrica en Factorio. Correcciones críticas de desconexión de postes en blueprints, gestión de entidades y compatibilidad con mods del ecosistema (releases 2.3.1 y 2.3.2).
+- **[Factorio Discord Rich Presence](https://github.com/enrik-0/factorio-discord-rich-presence)** — Aplicación de escritorio escrita en **Rust** con integración en **Lua** para mostrar estado de la partida, planeta, investigación activa, tiempo jugado y ciencia por minuto (SPM) en Discord. Incluye instalador para Windows (Inno Setup) con detección automática de Steam.
+- **[PowerOverload](https://github.com/tburrows13/PowerOverload)** — Contribuciones activas en **Lua** al mod de reestructuración de la red eléctrica en Factorio. Correcciones críticas de desconexión de postes en blueprints, gestión de entidades y compatibilidad con mods del ecosistema.
 
 ---
 
