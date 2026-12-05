@@ -21,7 +21,7 @@ Actualmente trabajando en **ITECAM** y desarrollando soluciones de observabilida
 
 ## 🚀 Proyectos destacados y en desarrollo
 
-- **[TraceAgent](https://github.com/LixusSoftware/TraceAgent)** *(Lixus)* — Plataforma de observabilidad y trazabilidad en tiempo real para agentes de IA: registra llamadas a herramientas, rutas de decisión, eventos e inspección de grafos. Desarrollado con Python (FastAPI), React, streaming SSE y soporte nativo para LangChain.
+- **[TraceAgent](https://github.com/LixusSoftware/TraceAgent)** — Plataforma de observabilidad y trazabilidad en tiempo real para agentes de IA: registra llamadas a herramientas, rutas de decisión, eventos e inspección de grafos. Desarrollado con Python (FastAPI), React, streaming SSE y soporte nativo para LangChain.
 - **[neokimi](https://github.com/enrik-0/neokimi)** — Integración de Kimi Code en NeoVim.
 - **[decimetro](https://github.com/enrik-0/decimetro)** — App móvil de medición acústica con VU meter y pitido reactivo según umbrales de decibelios (React Native / Expo + TypeScript).
 - **[Vortex](https://github.com/enrik-0/vortex)** — Framework modular y ligero de backend en Java con enrutamiento dinámico, middleware configurable y bajo nivel de fricción.
